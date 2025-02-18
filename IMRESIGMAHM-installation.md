@@ -7,7 +7,7 @@
 
 * The full IMR waveform `IMRESIGMAHM` is then produced by smoothly attaching the inspiral-piece `InspiralESIGMAHM` to the plunge-merger-ringdown piece `NRSur7dq4`. This attachment is done via the Python package `gwnrtools`. Hence we need to install `gwnrtools` as well.
 
-## Setting up `InspiralESIGMAHM`:
+## Setting up `InspiralESIGMAHM`
 
 * **Getting the source code:** Clone this [`LALSuite` fork](https://git.ligo.org/kaushik.paul/lalsuite/-/tree/enigma_spins_v2023?ref_type=heads) and switch to the branch `enigma_spins_v2023` which contains the implementation of the inspiral piece of `IMRESIGMAHM`.
 
@@ -34,12 +34,12 @@
     ln -s /path/to/imresigmahm/etc/lalsuite-user-env.sh
     ```
 
-## Setting up `NRSur7dq4`:
+## Setting up `NRSur7dq4`
 * Download the `NRSur7dq4` [data file](https://git.ligo.org/lscsoft/lalsuite-extra/-/blob/master/data/lalsimulation/NRSur7dq4.h5) in some directory. Let's say the absolute path to this directory is `/path/to/NRSur7dq4_dir`.
 * Append the path of this directory to the shell environment variable `LAL_DATA_PATH` by running: `export LAL_DATA_PATH="$LAL_DATA_PATH:/path/to/NRSur7dq4_dir"`
 * To avoid performing the above step in every new terminal session, either add the above command to your `.bashrc` file (or follow the instructions [here](http://gitlab.icts.res.in/akash.maurya/Installation-instructions/wikis/conda-tricks), replacing `PYTHONPATH` with `LAL_DATA_PATH`, to set this environment variable automatically on activating your `conda` environment.)
 
-## Setting up `gwnrtools`:
+## Setting up `gwnrtools`
 * Activate your `conda` environment and install `gwnrtools` by running: `pip install git+https://github.com/gwnrtools/gwnrtools.git`
 
 ***
