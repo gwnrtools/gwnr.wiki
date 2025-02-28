@@ -35,9 +35,9 @@
     ```
 
 ## Setting up `NRSur7dq4`
-* Download the `NRSur7dq4` [data file](https://git.ligo.org/lscsoft/lalsuite-extra/-/blob/master/data/lalsimulation/NRSur7dq4.h5) in some directory. Let's say the absolute path to this directory is `/path/to/NRSur7dq4_dir`.
-* Append the path of this directory to the shell environment variable `LAL_DATA_PATH` by running: `export LAL_DATA_PATH="$LAL_DATA_PATH:/path/to/NRSur7dq4_dir"`
-* To avoid performing the above step in every new terminal session, either add the above command to your `.bashrc` file (or follow the instructions [here](http://gitlab.icts.res.in/akash.maurya/Installation-instructions/wikis/conda-tricks), replacing `PYTHONPATH` with `LAL_DATA_PATH`, to set this environment variable automatically on activating your `conda` environment.)
+* Download the `NRSur7dq4` [data file](https://git.ligo.org/lscsoft/lalsuite-extra/-/blob/master/data/lalsimulation/NRSur7dq4.h5) in some directory. Let's say the absolute path to this directory is `/path/to/NRSur7dq4`.
+* Append the path of this directory to the shell environment variable `LAL_DATA_PATH` by running: `export LAL_DATA_PATH="$LAL_DATA_PATH:/path/to/NRSur7dq4"`
+* To avoid performing the above step in every new terminal session, either add the above command to your `.bashrc` file, or follow the instructions [here](http://gitlab.icts.res.in/akash.maurya/Installation-instructions/wikis/conda-tricks), replacing `PYTHONPATH` with `LAL_DATA_PATH`, to set this environment variable automatically on activating your `conda` environment.
 
 ## Setting up `gwnrtools`
 * Activate your `conda` environment and install `gwnrtools` by running: `pip install git+https://github.com/gwnrtools/gwnrtools.git`
